@@ -1,0 +1,45 @@
+function countNegatives(arr) {
+  // implement your solution here
+  if (!Array.isArray(arr)) return false;
+  if ((!arr.every(x => typeof x === 'number' && Number.isFinite(x)))) return false;
+  return arr.filter(x => x < 0).length;
+}
+
+module.exports = { countNegatives };
+
+Time: o(n)
+Space: o(n)
+
+or
+
+
+function countNegatives(arr) {
+  // implement your solution here
+  if (!Array.isArray(arr)) return false;
+  let count = 0;
+  for (let i = 0; i < arr.length; i++){
+    const value = arr[i];
+    if (typeof value !== 'number' || !Number.isFinite(value)) return false;
+    if (value < 0) count++;
+  }
+  return count;
+}
+
+module.exports = { countNegatives };
+
+Time: o(n)
+Space: o(1)
+
+  0r
+
+function countNegatives(arr) {
+  // implement your solution here
+  if (!Array.isArray(arr)) return false;
+  if (!arr.every(x => typeof x === 'number' && Number.isFinite(x))) return false;
+  return arr.reduce((count, x) => count + (x < 0 ? 1 : 0), 0);
+}
+
+module.exports = { countNegatives };
+
+Time: o(n)
+Space: o(1)
