@@ -1,0 +1,8 @@
+function removeDuplicates(arr) {
+  // your code here
+  const uniqueArr = [... new Set(arr)];
+  return uniqueArr;
+ 
+}
+removeDuplicates([1, 2, 2, 3, 4, 4])
+module.exports = removeDuplicates;
