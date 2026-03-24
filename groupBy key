@@ -1,0 +1,17 @@
+function groupBy(arr, key) {
+    // Your implementation
+    return arr.reduce((res, item) => {
+        const groupkey = item[key];
+        if (!res[groupkey]) {
+            res[groupkey] = [];
+        }
+        res[groupkey].push(item);
+        return res;
+    },{})
+}
+groupBy([
+    { name: 'Alice', age: 25 },
+    { name: 'Bob', age: 30 },
+    { name: 'Charlie', age: 25 }
+],'age');
+module.exports = groupBy;
