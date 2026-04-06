@@ -1,0 +1,16 @@
+function countVowels(str) {
+    // Your implementation
+    const vovels = new Set(['a', 'e', 'i', 'o', 'u']);
+    let count = 0;
+    for (let char of str.toLowerCase()) {
+        if (vovels.has(char)) {
+            count++;
+        }
+    }
+    return count;
+}
+
+//For the purpose of user debugging.
+countVowels("JavaScript");
+
+module.exports = countVowels
